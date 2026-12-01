@@ -1,6 +1,6 @@
 # CourseAutomobile
 
-Application Java de simulation de courses automobiles (mini-projet L3 MIAGE, Université Paris Nanterre).
+Application Java de simulation de courses automobiles (projet L3 MIAGE, Université Paris Nanterre).
 
 ## Membres
 - Imane Haddag
